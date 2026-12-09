@@ -85,7 +85,7 @@ def main():
 
     # 历史 trend_data
     trend: dict = {}
-    for fc, tc, d, p, price, ts in hist_rows:
+    for hist_fc, hist_tc, d, p, price, ts in hist_rows:
         trend.setdefault(d, {}).setdefault(p, []).append({"t": ts, "v": float(price)})
 
     payload = {

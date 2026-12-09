@@ -104,6 +104,8 @@ jobs:
           if [ -f monitor-settings.json ]; then git add monitor-settings.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "chore: update flight monitor data"
+            # Incorporate concurrent manual configuration commits without overwriting them.
+            git pull --rebase origin main
             git push origin HEAD:main
           fi
       - name: Configure Pages
