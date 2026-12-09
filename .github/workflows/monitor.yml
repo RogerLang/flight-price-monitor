@@ -6,6 +6,10 @@ on:
     paths:
       - '.github/workflows/monitor.yml'
       - 'scripts/prepare_monitor.py'
+      - 'scripts/flight_report.py'
+      - 'core/flight_filter.py'
+      - 'crawlers/**'
+      - 'tests/test_flight_filter.py'
       - 'monitor-settings.json'
       - 'docs/index.html'
       - 'docs/live.html'
@@ -79,16 +83,16 @@ jobs:
           python -m playwright install chromium --with-deps
       - name: Run price monitor
         if: steps.config.outputs.active == 'true'
-        run: python main.py --once
-        timeout-minutes: 30
+        run: |
+          python -m unittest discover -s tests
+          date -u '+%Y-%m-%d %H:%M:%S' > .round-start
+          python main.py --once
+        timeout-minutes: 45
       - name: Export latest results
         if: steps.config.outputs.active == 'true'
         run: |
           mkdir -p docs/data
-          python scripts/export_results.py --db data/prices.db --out docs/data/latest.json
-          if [ -f docs/data/latest.json ]; then
-            python scripts/render_report.py --results-file docs/data/latest.json --out-dir docs/data
-          fi
+          python scripts/flight_report.py --since "$(cat .round-start)"
       - name: Prepare report if no prices collected yet
         run: |
           mkdir -p docs/data

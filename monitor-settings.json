@@ -29,5 +29,14 @@
     "tuniu",
     "qunar",
     "tongcheng"
-  ]
+  ],
+  "flight_filter": {
+    "airlines": [
+      "MU",
+      "CZ"
+    ],
+    "depart_after": "12:30",
+    "depart_before": "18:00",
+    "direct_only": true
+  }
 }

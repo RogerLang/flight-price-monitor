@@ -24,6 +24,7 @@ from typing import Any, List, Optional
 import httpx
 
 from core.models import FlightPrice
+from core.flight_filter import metadata, as_prices
 from .base import BaseCrawler
 
 UA = (
@@ -184,6 +185,10 @@ class FliggyCrawler(BaseCrawler):
                 continue
 
             offers = self._parse_offers(raw)
+            if self.config.get("flight_filter"):
+                results.extend(as_prices(offers, self.name, fc, tc, date, self.config["flight_filter"], self.logger))
+                self._sleep()
+                continue
             best = self._lowest_offer(offers)
             if best is not None and best.get("price"):
                 results.append(FlightPrice(
@@ -245,6 +250,9 @@ class FliggyCrawler(BaseCrawler):
                     "arrive_time": ds.get("arrTime") or ds.get("arrTimeShow"),
                     "price": price,
                 }
+                meta = metadata(ds)
+                if meta:
+                    offer.update(meta)
                 key = (offer["flight_no"], offer["depart_time"], offer["price"])
                 if key not in seen:
                     seen.add(key)

@@ -25,6 +25,7 @@ from typing import List, Optional
 import httpx
 
 from core.models import FlightPrice
+from core.flight_filter import as_prices, qunar_offers
 from .base import BaseCrawler
 
 
@@ -41,7 +42,7 @@ class QunarCrawler(BaseCrawler):
     )
 
     CITY_NAME = {
-        "SZX": "深圳", "KMG": "昆明", "PEK": "北京", "BJS": "北京",
+        "SZX": "深圳", "KMG": "昆明", "PEK": "北京", "BJS": "北京", "PKX": "北京",
         "SHA": "上海", "PVG": "上海", "CAN": "广州", "HGH": "杭州",
         "CTU": "成都", "SIA": "西安", "CKG": "重庆", "NKG": "南京",
         "WUH": "武汉", "CSX": "长沙", "XMN": "厦门", "SYX": "三亚",
@@ -115,7 +116,9 @@ class QunarCrawler(BaseCrawler):
             except Exception as e:
                 self.logger.exception("[qunar] %s 抓取异常: %s", date, e)
                 price = None
-            if price is not None:
+            if self.config.get("flight_filter"):
+                results.extend(as_prices(price or [], self.name, from_city.upper(), to_city.upper(), date, self.config["flight_filter"], self.logger))
+            elif price is not None:
                 results.append(FlightPrice(
                     platform=self.name,
                     from_city=from_city, to_city=to_city,
@@ -190,6 +193,9 @@ class QunarCrawler(BaseCrawler):
             self.logger.warning("[qunar] httpx 命中风控(1999)，可能是限流或token过期")
             return None
 
+        if self.config.get("flight_filter"):
+            offers = qunar_offers(text, self.logger)
+            return offers or None
         prices = self._extract_qunar_prices(text)
         if not prices:
             self.logger.warning("[qunar] httpx 响应无价格，len=%d", len(text))
@@ -289,6 +295,8 @@ class QunarCrawler(BaseCrawler):
         # 解析响应价格
         if snap["response_text"]:
             self._dump_raw_text(snap["response_text"], f"browser_{from_name}_{to_name}_{date}")
+            if self.config.get("flight_filter"):
+                return qunar_offers(snap["response_text"], self.logger)
             prices = self._extract_qunar_prices(snap["response_text"])
             if prices:
                 self.logger.info("[qunar] 浏览器提取价格列表: %s", sorted(set(prices)))

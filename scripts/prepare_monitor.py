@@ -36,6 +36,7 @@ if any((inputs.get(k) or "").strip() for k in route_fields):
     if threshold < 0:
         raise ValueError("Threshold must be nonnegative")
     settings = {
+        "flight_filter": settings.get("flight_filter", {}),
         "routes": [{"from": fc, "from_name": (inputs.get("from_name") or "").strip() or fc,
                     "to": tc, "to_name": (inputs.get("to_name") or "").strip() or tc,
                     "dates": outbound, "alert_threshold": threshold}],
@@ -57,7 +58,7 @@ if routes:
     cfg = yaml.safe_load(Path("config.example.yaml").read_text(encoding="utf-8"))
     cfg["routes"] = routes
     cfg["platforms"] = settings["platforms"]
-    cfg["crawler"].update(headless=True, debug=False)
+    cfg["crawler"].update(headless=True, debug=False, flight_filter=settings.get("flight_filter"))
     key = os.environ.get("SERVERCHAN_KEY", "")
     cfg["notifier"]["serverchan"].update(enabled=bool(key), send_key=key)
     Path("config.yaml").write_text(yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False), encoding="utf-8")

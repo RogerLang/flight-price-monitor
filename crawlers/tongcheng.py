@@ -12,6 +12,7 @@ import urllib.parse
 from typing import List
 
 from core.models import FlightPrice
+from core.flight_filter import as_prices, tongcheng_offers
 from .base import BaseCrawler
 
 
@@ -37,7 +38,7 @@ class TongchengCrawler(BaseCrawler):
     ]
 
     CITY_NAME = {
-        "SZX": "深圳", "KMG": "昆明", "PEK": "北京", "BJS": "北京",
+        "SZX": "深圳", "KMG": "昆明", "PEK": "北京", "BJS": "北京", "PKX": "北京",
         "SHA": "上海", "PVG": "上海", "CAN": "广州", "HGH": "杭州",
         "CTU": "成都", "SIA": "西安", "CKG": "重庆", "NKG": "南京",
         "WUH": "武汉", "CSX": "长沙", "XMN": "厦门", "SYX": "三亚",
@@ -73,6 +74,11 @@ class TongchengCrawler(BaseCrawler):
                             pass
                         page.wait_for_timeout(1200)
 
+                    if self.config.get("flight_filter"):
+                        offers = tongcheng_offers(captured, self._has_ticket, self.logger)
+                        results.extend(as_prices(offers, self.name, fc, tc, date, self.config["flight_filter"], self.logger))
+                        self._sleep()
+                        continue
                     price = self._pick_lowest(captured, page)
                     self._dump_xhr(captured, f"tongcheng_xhr_{date}")
                     if price is not None:
