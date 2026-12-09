@@ -1,0 +1,174 @@
+{
+  "ok": true,
+  "data": {
+    "query": {
+      "from": {
+        "code": "KMG",
+        "name": "北京大兴"
+      },
+      "to": {
+        "code": "PKX",
+        "name": "昆明长水"
+      },
+      "depart_dates": [
+        "2027-01-31"
+      ],
+      "return_dates": [
+        "2027-02-14",
+        "2027-02-15"
+      ],
+      "platforms": [
+        "fliggy",
+        "tuniu",
+        "qunar",
+        "tongcheng"
+      ],
+      "threshold": 0,
+      "query_time": "2026-12-09 10:06:22"
+    },
+    "results": [
+      {
+        "platform": "tongcheng",
+        "from": "PKX",
+        "to": "KMG",
+        "date": "2027-01-31",
+        "price": 1530.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-09 09:59:04"
+      },
+      {
+        "platform": "qunar",
+        "from": "KMG",
+        "to": "PKX",
+        "date": "2027-02-14",
+        "price": 1810.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-09 10:05:27"
+      },
+      {
+        "platform": "qunar",
+        "from": "KMG",
+        "to": "PKX",
+        "date": "2027-02-15",
+        "price": 1489.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-09 10:05:40"
+      },
+      {
+        "platform": "tongcheng",
+        "from": "KMG",
+        "to": "PKX",
+        "date": "2027-02-14",
+        "price": 2130.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-09 10:06:01"
+      },
+      {
+        "platform": "tongcheng",
+        "from": "KMG",
+        "to": "PKX",
+        "date": "2027-02-15",
+        "price": 2040.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-09 10:06:22"
+      }
+    ],
+    "summary": [
+      {
+        "from": "KMG",
+        "to": "PKX",
+        "date": "2027-02-14",
+        "per_platform": {
+          "qunar": 1810.0,
+          "tongcheng": 2130.0
+        },
+        "min_price": 1810.0,
+        "best_platform": "qunar",
+        "best_flight": "",
+        "best_depart_time": "",
+        "best_arrive_time": ""
+      },
+      {
+        "from": "KMG",
+        "to": "PKX",
+        "date": "2027-02-15",
+        "per_platform": {
+          "qunar": 1489.0,
+          "tongcheng": 2040.0
+        },
+        "min_price": 1489.0,
+        "best_platform": "qunar",
+        "best_flight": "",
+        "best_depart_time": "",
+        "best_arrive_time": ""
+      },
+      {
+        "from": "PKX",
+        "to": "KMG",
+        "date": "2027-01-31",
+        "per_platform": {
+          "tongcheng": 1530.0
+        },
+        "min_price": 1530.0,
+        "best_platform": "tongcheng",
+        "best_flight": "",
+        "best_depart_time": "",
+        "best_arrive_time": ""
+      }
+    ],
+    "trend": {
+      "2027-01-31": {
+        "tongcheng": [
+          {
+            "t": "2026-12-09 09:59:04",
+            "v": 1530.0
+          }
+        ]
+      },
+      "2027-02-14": {
+        "qunar": [
+          {
+            "t": "2026-12-09 10:05:27",
+            "v": 1810.0
+          }
+        ],
+        "tongcheng": [
+          {
+            "t": "2026-12-09 10:06:01",
+            "v": 2130.0
+          }
+        ]
+      },
+      "2027-02-15": {
+        "qunar": [
+          {
+            "t": "2026-12-09 10:05:40",
+            "v": 1489.0
+          }
+        ],
+        "tongcheng": [
+          {
+            "t": "2026-12-09 10:06:22",
+            "v": 2040.0
+          }
+        ]
+      }
+    },
+    "generated_at": "2026-12-09T10:06:30.357269Z"
+  }
+}
