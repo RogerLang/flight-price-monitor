@@ -9,6 +9,17 @@
         "2027-01-31"
       ],
       "alert_threshold": 0
+    },
+    {
+      "from": "KMG",
+      "from_name": "昆明长水",
+      "to": "PKX",
+      "to_name": "北京大兴",
+      "dates": [
+        "2027-02-14",
+        "2027-02-15"
+      ],
+      "alert_threshold": 0
     }
   ],
   "platforms": [

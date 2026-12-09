@@ -72,12 +72,16 @@ def main():
         print("No results in latest window")
         return
 
-    # 从 summary 推断 query 信息
-    from_codes = list({s["from"] for s in summary})
-    to_codes   = list({s["to"]   for s in summary})
-    platforms  = sorted({r["platform"] for r in results})
-    depart_dates = sorted({s["date"] for s in summary if s["from"] == from_codes[0]})
-    return_dates = sorted({s["date"] for s in summary if s["from"] == to_codes[0]}) if len(to_codes) > 1 else []
+    # Preserve the configured outbound direction rather than unordered set order.
+    settings_path = Path("monitor-settings.json")
+    configured = json.loads(settings_path.read_text(encoding="utf-8")) if settings_path.exists() else {}
+    routes_cfg = configured.get("routes") or []
+    outbound = routes_cfg[0] if routes_cfg else {"from": summary[0]["from"], "to": summary[0]["to"]}
+    fc, tc = outbound["from"], outbound["to"]
+    from_name, to_name = outbound.get("from_name", fc), outbound.get("to_name", tc)
+    platforms = configured.get("platforms") or sorted({r["platform"] for r in results})
+    depart_dates = sorted({s["date"] for s in summary if s["from"] == fc and s["to"] == tc})
+    return_dates = sorted({s["date"] for s in summary if s["from"] == tc and s["to"] == fc})
 
     # 历史 trend_data
     trend: dict = {}
@@ -88,8 +92,8 @@ def main():
         "ok": True,
         "data": {
             "query": {
-                "from": {"code": from_codes[0], "name": from_codes[0]},
-                "to":   {"code": to_codes[0],   "name": to_codes[0]},
+                "from": {"code": fc, "name": from_name},
+                "to":   {"code": tc, "name": to_name},
                 "depart_dates": depart_dates,
                 "return_dates": return_dates,
                 "platforms": platforms,
