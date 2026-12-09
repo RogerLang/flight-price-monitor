@@ -1,41 +1,41 @@
 name: Flight Price Monitor
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/monitor.yml'
+      - 'scripts/prepare_monitor.py'
+      - 'docs/index.html'
+      - 'docs/live.html'
   schedule:
-    # 每天 01:00 / 07:00 / 13:00 / 19:00 UTC（北京时间 09/15/21/03 点）
     - cron: '0 1,7,13,19 * * *'
   workflow_dispatch:
     inputs:
       from_code:
-        description: '出发地三字码 (如 LZO)'
-        required: true
-        default: 'LZO'
-      from_name:
-        description: '出发地名称 (如 泸州)'
-        required: true
-        default: '泸州'
-      to_code:
-        description: '目的地三字码 (如 BJS)'
-        required: true
-        default: 'BJS'
-      to_name:
-        description: '目的地名称 (如 北京)'
-        required: true
-        default: '北京'
-      depart_dates:
-        description: '去程日期, 逗号分隔 (如 2026-09-30,2026-10-01)'
-        required: true
-        default: '2026-09-30,2026-10-01,2026-10-02'
-      return_dates:
-        description: '回程日期, 逗号分隔 (可选)'
+        description: '出发地三字码；留空沿用已保存配置'
         required: false
-        default: '2026-10-06'
+      from_name:
+        description: '出发地名称（可选）'
+        required: false
+      to_code:
+        description: '目的地三字码'
+        required: false
+      to_name:
+        description: '目的地名称（可选）'
+        required: false
+      depart_dates:
+        description: '去程日期（YYYY-MM-DD，逗号分隔）'
+        required: false
+      return_dates:
+        description: '回程日期（可选，逗号分隔）'
+        required: false
       platforms:
         description: '平台: fliggy,tuniu,qunar,tongcheng,ctrip'
         required: false
         default: 'fliggy,tuniu,qunar,tongcheng'
       threshold:
-        description: '低价提醒阈值（元）'
+        description: '低价提醒阈值（元，0为关闭）'
         required: false
         default: '0'
 
@@ -44,59 +44,72 @@ permissions:
   pages: write
   id-token: write
 
+concurrency:
+  group: flight-monitor-main
+  cancel-in-progress: false
+
 jobs:
   monitor:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
-
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-          cache: 'pip'
-
+      - name: Prepare and persist monitor configuration
+        id: config
+        env:
+          EVENT_INPUTS: ${{ toJSON(github.event.inputs) }}
+          SERVERCHAN_KEY: ${{ secrets.SERVERCHAN_KEY }}
+        run: |
+          pip install PyYAML
+          python scripts/prepare_monitor.py
       - name: Install dependencies
+        if: steps.config.outputs.active == 'true'
         run: |
           pip install -r requirements.txt
           python -m playwright install chromium --with-deps
-
-      - name: Build config from workflow_dispatch or defaults
-        run: |
-          python scripts/build_config.py \
-            --from-code "${{ github.event.inputs.from_code || 'LZO' }}" \
-            --from-name "${{ github.event.inputs.from_name || '泸州' }}" \
-            --to-code "${{ github.event.inputs.to_code || 'BJS' }}" \
-            --to-name "${{ github.event.inputs.to_name || '北京' }}" \
-            --dates "${{ github.event.inputs.depart_dates || '2026-09-30,2026-10-01,2026-10-02' }}" \
-            --return-dates "${{ github.event.inputs.return_dates || '2026-10-06' }}" \
-            --platforms "${{ github.event.inputs.platforms || 'fliggy,tuniu,qunar,tongcheng' }}" \
-            --threshold "${{ github.event.inputs.threshold || '0' }}" \
-            --serverchan-key "${{ secrets.SERVERCHAN_KEY }}" \
-            --output config.yaml
-
-      - name: Run price monitor (one round)
+      - name: Run price monitor
+        if: steps.config.outputs.active == 'true'
         run: python main.py --once
-        timeout-minutes: 15
-
-      - name: Export latest results to JSON
+        timeout-minutes: 30
+      - name: Export latest results
+        if: steps.config.outputs.active == 'true'
         run: |
           mkdir -p docs/data
-          python scripts/export_results.py \
-            --db data/prices.db \
-            --out docs/data/latest.json
-
-      - name: Render HTML report
+          python scripts/export_results.py --db data/prices.db --out docs/data/latest.json
+          if [ -f docs/data/latest.json ]; then
+            python scripts/render_report.py --results-file docs/data/latest.json --out-dir docs/data
+          fi
+      - name: Prepare report if no prices collected yet
         run: |
-          python scripts/render_report.py \
-            --results-file docs/data/latest.json \
-            --out-dir docs/data
-
-      - name: Commit data & report
+          mkdir -p docs/data
+          if [ ! -f docs/data/report.html ]; then
+            printf '%s\n' '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>机票监控</title><h1>尚无票价记录</h1><p>请在 GitHub Actions 的 Flight Price Monitor 中填写航线和出发日期并运行。抓取成功后，本页将自动更新。</p><p><a href="https://github.com/RogerLang/flight-price-monitor/actions/workflows/monitor.yml">设置监控航线</a> · <a href="../">返回主页</a></p></html>' > docs/data/report.html
+          fi
+      - name: Commit database, public configuration and report
         run: |
-          git config user.name  "github-actions[bot]"
+          git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add docs/data/
-          git diff --staged --quiet || git commit -m "chore: update price data $(date -u '+%Y-%m-%d %H:%M UTC')"
-          git push
+          git add -f docs/data/
+          if [ -f data/prices.db ]; then git add -f data/prices.db; fi
+          if [ -f monitor-settings.json ]; then git add monitor-settings.json; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update flight monitor data"
+            git push origin HEAD:main
+          fi
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - name: Deploy Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
