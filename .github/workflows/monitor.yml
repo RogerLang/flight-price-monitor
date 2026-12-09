@@ -6,10 +6,12 @@ on:
     paths:
       - '.github/workflows/monitor.yml'
       - 'scripts/prepare_monitor.py'
+      - 'monitor-settings.json'
       - 'docs/index.html'
       - 'docs/live.html'
   schedule:
-    - cron: '0 1,7,13,19 * * *'
+    # 09:00 Beijing/Singapore time (01:00 UTC)
+    - cron: '0 1 * * *'
   workflow_dispatch:
     inputs:
       from_code:

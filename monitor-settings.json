@@ -1,0 +1,20 @@
+{
+  "routes": [
+    {
+      "from": "PKX",
+      "from_name": "北京大兴",
+      "to": "KMG",
+      "to_name": "昆明长水",
+      "dates": [
+        "2027-01-31"
+      ],
+      "alert_threshold": 0
+    }
+  ],
+  "platforms": [
+    "fliggy",
+    "tuniu",
+    "qunar",
+    "tongcheng"
+  ]
+}
