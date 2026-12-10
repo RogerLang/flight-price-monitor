@@ -107,6 +107,9 @@ def as_prices(offers, platform, fc, tc, date, rules, logger):
         if not number(no) or no[:2] not in rules["airlines"]:
             rejected["airline_or_no"]+=1
             continue
+        if no in rules.get("exclude_flight_nos", []):
+            rejected["excluded_flight"]+=1
+            continue
         if o.get("departure_airport")!=fc or o.get("arrival_airport")!=tc:
             rejected["airport"]+=1
             continue

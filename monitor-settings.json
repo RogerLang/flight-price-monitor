@@ -37,6 +37,9 @@
     ],
     "depart_after": "12:30",
     "depart_before": "18:00",
-    "direct_only": true
+    "direct_only": true,
+    "exclude_flight_nos": [
+      "MU8089"
+    ]
   }
 }

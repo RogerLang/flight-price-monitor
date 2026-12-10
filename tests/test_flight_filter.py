@@ -15,6 +15,11 @@ class FlightFilterTest(unittest.TestCase):
         bad=[good|{"departure_airport":"PEK"},good|{"flight_no":"CA1234"},good|{"depart_time":"12:29"},good|{"depart_time":"18:01"},good|{"departure_airport":""}]
         self.assertEqual(len(self.filtered(bad+[good,good|{"price":1100}])),1)
         self.assertEqual(self.filtered([good,good|{"price":1100}])[0].price,1100)
+    def test_excluded_flight_number(self):
+        self.rules["exclude_flight_nos"]=["MU8089"]
+        good=metadata(self.flight)|{"price":1200}
+        excluded=good|{"flight_no":"MU8089"}
+        self.assertEqual([p.flight_no for p in self.filtered([good,excluded])],["MU5702"])
     def test_transfer_and_codeshare(self):
         self.assertIsNone(metadata(self.flight|{"isTransfer":True}))
         self.assertIsNone(metadata(self.flight|{"segments":[{},{}]}))

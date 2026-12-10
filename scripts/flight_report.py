@@ -26,6 +26,7 @@ def main():
         except (TypeError,ValueError): continue
         if extra.get("kind")!="flight_verified_v1" or (r["from_city"],r["to_city"],r["depart_date"]) not in routes: continue
         if r["platform"] not in platforms or r["flight_no"][:2] not in rules["airlines"] or not rules["depart_after"]<=r["depart_time"]<=rules["depart_before"]: continue
+        if r["flight_no"] in rules.get("exclude_flight_nos", []): continue
         history.append({k:r[k] for k in ("platform","from_city","to_city","depart_date","price","airline","flight_no","depart_time","arrive_time","fetched_at")}|{"operating_confirmed":extra.get("operating_confirmed",False)})
     con.close()
     latest=[r for r in history if r["fetched_at"]>=args.since]
