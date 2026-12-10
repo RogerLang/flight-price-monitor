@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T11:17:27.600971+00:00",
-  "round_start_utc": "2026-12-09 10:56:48",
+  "generated_at": "2026-12-10T15:18:06.816367+00:00",
+  "round_start_utc": "2026-12-10 14:56:04",
   "filters": {
     "airlines": [
       "MU",
@@ -47,12 +47,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-01-31",
-      "price": 2100,
+      "price": 2100.0,
       "airline": "东方航空",
       "flight_no": "MU5702",
       "depart_time": "12:30",
       "arrive_time": "15:50",
-      "fetched_at": "2026-12-09 11:08:27",
+      "fetched_at": "2026-12-10 15:08:36",
       "operating_confirmed": false
     },
     {
@@ -60,12 +60,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-01-31",
-      "price": 2540,
+      "price": 2540.0,
       "airline": "南方航空",
       "flight_no": "CZ4503",
       "depart_time": "12:30",
       "arrive_time": "15:50",
-      "fetched_at": "2026-12-09 11:08:27",
+      "fetched_at": "2026-12-10 15:08:36",
       "operating_confirmed": false
     },
     {
@@ -73,12 +73,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-01-31",
-      "price": 1760,
+      "price": 1760.0,
       "airline": "南方航空",
       "flight_no": "CZ5655",
       "depart_time": "12:50",
       "arrive_time": "16:30",
-      "fetched_at": "2026-12-09 11:08:27",
+      "fetched_at": "2026-12-10 15:08:36",
       "operating_confirmed": false
     },
     {
@@ -86,12 +86,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-01-31",
-      "price": 1860,
+      "price": 1860.0,
       "airline": "东方航空",
       "flight_no": "MU8318",
       "depart_time": "12:50",
       "arrive_time": "16:30",
-      "fetched_at": "2026-12-09 11:08:27",
+      "fetched_at": "2026-12-10 15:08:36",
       "operating_confirmed": false
     },
     {
@@ -99,12 +99,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-01-31",
-      "price": 1760,
+      "price": 1760.0,
       "airline": "南方航空",
       "flight_no": "CZ8905",
       "depart_time": "14:40",
       "arrive_time": "18:15",
-      "fetched_at": "2026-12-09 11:08:27",
+      "fetched_at": "2026-12-10 15:08:36",
       "operating_confirmed": false
     },
     {
@@ -112,12 +112,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-01-31",
-      "price": 1860,
+      "price": 1860.0,
       "airline": "东方航空",
       "flight_no": "MU8508",
       "depart_time": "14:40",
       "arrive_time": "18:15",
-      "fetched_at": "2026-12-09 11:08:27",
+      "fetched_at": "2026-12-10 15:08:36",
       "operating_confirmed": false
     },
     {
@@ -125,12 +125,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-01-31",
-      "price": 1760,
+      "price": 1760.0,
       "airline": "南方航空",
       "flight_no": "CZ6159",
       "depart_time": "15:45",
       "arrive_time": "19:25",
-      "fetched_at": "2026-12-09 11:08:27",
+      "fetched_at": "2026-12-10 15:08:36",
       "operating_confirmed": false
     },
     {
@@ -138,12 +138,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-01-31",
-      "price": 1860,
+      "price": 1860.0,
       "airline": "东方航空",
       "flight_no": "MU8358",
       "depart_time": "15:45",
       "arrive_time": "19:25",
-      "fetched_at": "2026-12-09 11:08:27",
+      "fetched_at": "2026-12-10 15:08:36",
       "operating_confirmed": false
     },
     {
@@ -151,12 +151,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-01-31",
-      "price": 2100,
+      "price": 2100.0,
       "airline": "东方航空",
       "flight_no": "MU5706",
       "depart_time": "16:30",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-09 11:08:27",
+      "fetched_at": "2026-12-10 15:08:36",
       "operating_confirmed": false
     },
     {
@@ -164,12 +164,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-01-31",
-      "price": 2540,
+      "price": 2540.0,
       "airline": "南方航空",
       "flight_no": "CZ4507",
       "depart_time": "16:30",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-09 11:08:27",
+      "fetched_at": "2026-12-10 15:08:36",
       "operating_confirmed": false
     },
     {
@@ -177,12 +177,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-01",
-      "price": 2380,
+      "price": 2380.0,
       "airline": "东方航空",
       "flight_no": "MU5702",
       "depart_time": "12:30",
       "arrive_time": "15:50",
-      "fetched_at": "2026-12-09 11:08:45",
+      "fetched_at": "2026-12-10 15:09:00",
       "operating_confirmed": false
     },
     {
@@ -190,12 +190,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-01",
-      "price": 2880,
+      "price": 2880.0,
       "airline": "南方航空",
       "flight_no": "CZ4503",
       "depart_time": "12:30",
       "arrive_time": "15:50",
-      "fetched_at": "2026-12-09 11:08:45",
+      "fetched_at": "2026-12-10 15:09:00",
       "operating_confirmed": false
     },
     {
@@ -203,12 +203,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-01",
-      "price": 1760,
+      "price": 1760.0,
       "airline": "南方航空",
       "flight_no": "CZ5655",
       "depart_time": "12:50",
       "arrive_time": "16:30",
-      "fetched_at": "2026-12-09 11:08:45",
+      "fetched_at": "2026-12-10 15:09:00",
       "operating_confirmed": false
     },
     {
@@ -216,12 +216,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-01",
-      "price": 1860,
+      "price": 1860.0,
       "airline": "东方航空",
       "flight_no": "MU8318",
       "depart_time": "12:50",
       "arrive_time": "16:30",
-      "fetched_at": "2026-12-09 11:08:45",
+      "fetched_at": "2026-12-10 15:09:00",
       "operating_confirmed": false
     },
     {
@@ -229,12 +229,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-01",
-      "price": 1760,
+      "price": 1760.0,
       "airline": "南方航空",
       "flight_no": "CZ8905",
       "depart_time": "14:40",
       "arrive_time": "18:15",
-      "fetched_at": "2026-12-09 11:08:45",
+      "fetched_at": "2026-12-10 15:09:00",
       "operating_confirmed": false
     },
     {
@@ -242,12 +242,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-01",
-      "price": 1860,
+      "price": 1860.0,
       "airline": "东方航空",
       "flight_no": "MU8508",
       "depart_time": "14:40",
       "arrive_time": "18:15",
-      "fetched_at": "2026-12-09 11:08:45",
+      "fetched_at": "2026-12-10 15:09:00",
       "operating_confirmed": false
     },
     {
@@ -255,12 +255,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-01",
-      "price": 1760,
+      "price": 1760.0,
       "airline": "南方航空",
       "flight_no": "CZ6159",
       "depart_time": "15:45",
       "arrive_time": "19:25",
-      "fetched_at": "2026-12-09 11:08:45",
+      "fetched_at": "2026-12-10 15:09:00",
       "operating_confirmed": false
     },
     {
@@ -268,12 +268,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-01",
-      "price": 1860,
+      "price": 1860.0,
       "airline": "东方航空",
       "flight_no": "MU8358",
       "depart_time": "15:45",
       "arrive_time": "19:25",
-      "fetched_at": "2026-12-09 11:08:45",
+      "fetched_at": "2026-12-10 15:09:00",
       "operating_confirmed": false
     },
     {
@@ -281,12 +281,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-01",
-      "price": 2380,
+      "price": 2380.0,
       "airline": "东方航空",
       "flight_no": "MU6141",
       "depart_time": "15:50",
       "arrive_time": "19:00",
-      "fetched_at": "2026-12-09 11:08:45",
+      "fetched_at": "2026-12-10 15:09:00",
       "operating_confirmed": false
     },
     {
@@ -294,12 +294,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-01",
-      "price": 2100,
+      "price": 2100.0,
       "airline": "东方航空",
       "flight_no": "MU5706",
       "depart_time": "16:30",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-09 11:08:45",
+      "fetched_at": "2026-12-10 15:09:00",
       "operating_confirmed": false
     },
     {
@@ -307,12 +307,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-01",
-      "price": 2540,
+      "price": 2540.0,
       "airline": "南方航空",
       "flight_no": "CZ4507",
       "depart_time": "16:30",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-09 11:08:45",
+      "fetched_at": "2026-12-10 15:09:00",
       "operating_confirmed": false
     },
     {
@@ -320,12 +320,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-02",
-      "price": 2100,
+      "price": 2100.0,
       "airline": "东方航空",
       "flight_no": "MU5702",
       "depart_time": "12:30",
       "arrive_time": "15:50",
-      "fetched_at": "2026-12-09 11:09:05",
+      "fetched_at": "2026-12-10 15:09:24",
       "operating_confirmed": false
     },
     {
@@ -333,12 +333,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-02",
-      "price": 2540,
+      "price": 2540.0,
       "airline": "南方航空",
       "flight_no": "CZ4503",
       "depart_time": "12:30",
       "arrive_time": "15:50",
-      "fetched_at": "2026-12-09 11:09:05",
+      "fetched_at": "2026-12-10 15:09:24",
       "operating_confirmed": false
     },
     {
@@ -346,12 +346,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-02",
-      "price": 2100,
+      "price": 2100.0,
       "airline": "南方航空",
       "flight_no": "CZ5655",
       "depart_time": "12:50",
       "arrive_time": "16:30",
-      "fetched_at": "2026-12-09 11:09:05",
+      "fetched_at": "2026-12-10 15:09:24",
       "operating_confirmed": false
     },
     {
@@ -359,12 +359,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-02",
-      "price": 2200,
+      "price": 2200.0,
       "airline": "东方航空",
       "flight_no": "MU8318",
       "depart_time": "12:50",
       "arrive_time": "16:30",
-      "fetched_at": "2026-12-09 11:09:05",
+      "fetched_at": "2026-12-10 15:09:24",
       "operating_confirmed": false
     },
     {
@@ -372,12 +372,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-02",
-      "price": 2100,
+      "price": 2100.0,
       "airline": "南方航空",
       "flight_no": "CZ6159",
       "depart_time": "15:45",
       "arrive_time": "19:25",
-      "fetched_at": "2026-12-09 11:09:05",
+      "fetched_at": "2026-12-10 15:09:24",
       "operating_confirmed": false
     },
     {
@@ -385,12 +385,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-02",
-      "price": 2200,
+      "price": 2200.0,
       "airline": "东方航空",
       "flight_no": "MU8358",
       "depart_time": "15:45",
       "arrive_time": "19:25",
-      "fetched_at": "2026-12-09 11:09:05",
+      "fetched_at": "2026-12-10 15:09:24",
       "operating_confirmed": false
     },
     {
@@ -398,12 +398,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-02",
-      "price": 2380,
+      "price": 2380.0,
       "airline": "东方航空",
       "flight_no": "MU6141",
       "depart_time": "15:50",
       "arrive_time": "19:00",
-      "fetched_at": "2026-12-09 11:09:05",
+      "fetched_at": "2026-12-10 15:09:24",
       "operating_confirmed": false
     },
     {
@@ -411,12 +411,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-02",
-      "price": 2100,
+      "price": 2100.0,
       "airline": "东方航空",
       "flight_no": "MU5706",
       "depart_time": "16:30",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-09 11:09:05",
+      "fetched_at": "2026-12-10 15:09:24",
       "operating_confirmed": false
     },
     {
@@ -424,12 +424,12 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-02",
-      "price": 2540,
+      "price": 2540.0,
       "airline": "南方航空",
       "flight_no": "CZ4507",
       "depart_time": "16:30",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-09 11:09:05",
+      "fetched_at": "2026-12-10 15:09:24",
       "operating_confirmed": false
     },
     {
@@ -437,12 +437,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-14",
-      "price": 2840,
+      "price": 2840.0,
       "airline": "南方航空",
       "flight_no": "CZ4342",
       "depart_time": "13:15",
       "arrive_time": "16:25",
-      "fetched_at": "2026-12-09 11:16:49",
+      "fetched_at": "2026-12-10 15:17:27",
       "operating_confirmed": false
     },
     {
@@ -450,12 +450,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-14",
-      "price": 3380,
+      "price": 3380.0,
       "airline": "东方航空",
       "flight_no": "MU3102",
       "depart_time": "13:15",
       "arrive_time": "16:45",
-      "fetched_at": "2026-12-09 11:16:49",
+      "fetched_at": "2026-12-10 15:17:27",
       "operating_confirmed": false
     },
     {
@@ -463,12 +463,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-14",
-      "price": 3380,
+      "price": 3380.0,
       "airline": "南方航空",
       "flight_no": "CZ3902",
       "depart_time": "13:15",
       "arrive_time": "16:45",
-      "fetched_at": "2026-12-09 11:16:49",
+      "fetched_at": "2026-12-10 15:17:27",
       "operating_confirmed": false
     },
     {
@@ -476,12 +476,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-14",
-      "price": 3380,
+      "price": 3380.0,
       "airline": "南方航空",
       "flight_no": "CZ4510",
       "depart_time": "15:00",
       "arrive_time": "18:30",
-      "fetched_at": "2026-12-09 11:16:49",
+      "fetched_at": "2026-12-10 15:17:27",
       "operating_confirmed": false
     },
     {
@@ -489,12 +489,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-14",
-      "price": 3380,
+      "price": 3380.0,
       "airline": "东方航空",
       "flight_no": "MU5709",
       "depart_time": "15:00",
       "arrive_time": "18:30",
-      "fetched_at": "2026-12-09 11:16:49",
+      "fetched_at": "2026-12-10 15:17:27",
       "operating_confirmed": false
     },
     {
@@ -502,12 +502,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-14",
-      "price": 3380,
+      "price": 3380.0,
       "airline": "东方航空",
       "flight_no": "MU8333",
       "depart_time": "15:35",
       "arrive_time": "18:55",
-      "fetched_at": "2026-12-09 11:16:49",
+      "fetched_at": "2026-12-10 15:17:27",
       "operating_confirmed": false
     },
     {
@@ -515,12 +515,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-14",
-      "price": 3380,
+      "price": 3380.0,
       "airline": "南方航空",
       "flight_no": "CZ6112",
       "depart_time": "15:35",
       "arrive_time": "18:55",
-      "fetched_at": "2026-12-09 11:16:49",
+      "fetched_at": "2026-12-10 15:17:27",
       "operating_confirmed": false
     },
     {
@@ -528,12 +528,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-14",
-      "price": 3380,
+      "price": 3380.0,
       "airline": "南方航空",
       "flight_no": "CZ4512",
       "depart_time": "16:20",
       "arrive_time": "19:45",
-      "fetched_at": "2026-12-09 11:16:49",
+      "fetched_at": "2026-12-10 15:17:27",
       "operating_confirmed": false
     },
     {
@@ -541,12 +541,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-14",
-      "price": 3380,
+      "price": 3380.0,
       "airline": "东方航空",
       "flight_no": "MU5711",
       "depart_time": "16:20",
       "arrive_time": "19:45",
-      "fetched_at": "2026-12-09 11:16:49",
+      "fetched_at": "2026-12-10 15:17:27",
       "operating_confirmed": false
     },
     {
@@ -554,12 +554,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-14",
-      "price": 3370,
+      "price": 3370.0,
       "airline": "东方航空",
       "flight_no": "MU5707",
       "depart_time": "17:05",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-09 11:16:49",
+      "fetched_at": "2026-12-10 15:17:27",
       "operating_confirmed": false
     },
     {
@@ -567,12 +567,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-14",
-      "price": 3380,
+      "price": 3380.0,
       "airline": "南方航空",
       "flight_no": "CZ4508",
       "depart_time": "17:05",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-09 11:16:49",
+      "fetched_at": "2026-12-10 15:17:27",
       "operating_confirmed": false
     },
     {
@@ -580,12 +580,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-14",
-      "price": 3380,
+      "price": 3380.0,
       "airline": "东方航空",
       "flight_no": "MU8319",
       "depart_time": "17:35",
       "arrive_time": "21:00",
-      "fetched_at": "2026-12-09 11:16:49",
+      "fetched_at": "2026-12-10 15:17:27",
       "operating_confirmed": false
     },
     {
@@ -593,12 +593,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-14",
-      "price": 3380,
+      "price": 3380.0,
       "airline": "南方航空",
       "flight_no": "CZ5656",
       "depart_time": "17:35",
       "arrive_time": "21:00",
-      "fetched_at": "2026-12-09 11:16:49",
+      "fetched_at": "2026-12-10 15:17:27",
       "operating_confirmed": false
     },
     {
@@ -606,12 +606,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-15",
-      "price": 2440,
+      "price": 2440.0,
       "airline": "南方航空",
       "flight_no": "CZ3902",
       "depart_time": "13:15",
       "arrive_time": "16:45",
-      "fetched_at": "2026-12-09 11:17:17",
+      "fetched_at": "2026-12-10 15:17:55",
       "operating_confirmed": false
     },
     {
@@ -619,12 +619,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-15",
-      "price": 2540,
+      "price": 2540.0,
       "airline": "东方航空",
       "flight_no": "MU3102",
       "depart_time": "13:15",
       "arrive_time": "16:45",
-      "fetched_at": "2026-12-09 11:17:17",
+      "fetched_at": "2026-12-10 15:17:55",
       "operating_confirmed": false
     },
     {
@@ -632,12 +632,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-15",
-      "price": 2840,
+      "price": 2840.0,
       "airline": "南方航空",
       "flight_no": "CZ4342",
       "depart_time": "13:15",
       "arrive_time": "16:25",
-      "fetched_at": "2026-12-09 11:17:17",
+      "fetched_at": "2026-12-10 15:17:55",
       "operating_confirmed": false
     },
     {
@@ -645,12 +645,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-15",
-      "price": 2380,
+      "price": 2380.0,
       "airline": "东方航空",
       "flight_no": "MU5709",
       "depart_time": "15:00",
       "arrive_time": "18:30",
-      "fetched_at": "2026-12-09 11:17:17",
+      "fetched_at": "2026-12-10 15:17:55",
       "operating_confirmed": false
     },
     {
@@ -658,12 +658,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-15",
-      "price": 2880,
+      "price": 2880.0,
       "airline": "南方航空",
       "flight_no": "CZ4510",
       "depart_time": "15:00",
       "arrive_time": "18:30",
-      "fetched_at": "2026-12-09 11:17:17",
+      "fetched_at": "2026-12-10 15:17:55",
       "operating_confirmed": false
     },
     {
@@ -671,12 +671,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-15",
-      "price": 2440,
+      "price": 2440.0,
       "airline": "南方航空",
       "flight_no": "CZ6112",
       "depart_time": "15:35",
       "arrive_time": "18:55",
-      "fetched_at": "2026-12-09 11:17:17",
+      "fetched_at": "2026-12-10 15:17:55",
       "operating_confirmed": false
     },
     {
@@ -684,12 +684,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-15",
-      "price": 2540,
+      "price": 2540.0,
       "airline": "东方航空",
       "flight_no": "MU8333",
       "depart_time": "15:35",
       "arrive_time": "18:55",
-      "fetched_at": "2026-12-09 11:17:17",
+      "fetched_at": "2026-12-10 15:17:55",
       "operating_confirmed": false
     },
     {
@@ -697,12 +697,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-15",
-      "price": 2380,
+      "price": 2380.0,
       "airline": "东方航空",
       "flight_no": "MU5711",
       "depart_time": "16:20",
       "arrive_time": "19:45",
-      "fetched_at": "2026-12-09 11:17:17",
+      "fetched_at": "2026-12-10 15:17:55",
       "operating_confirmed": false
     },
     {
@@ -710,12 +710,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-15",
-      "price": 2880,
+      "price": 2880.0,
       "airline": "南方航空",
       "flight_no": "CZ4512",
       "depart_time": "16:20",
       "arrive_time": "19:45",
-      "fetched_at": "2026-12-09 11:17:17",
+      "fetched_at": "2026-12-10 15:17:55",
       "operating_confirmed": false
     },
     {
@@ -723,12 +723,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-15",
-      "price": 2380,
+      "price": 2380.0,
       "airline": "东方航空",
       "flight_no": "MU5707",
       "depart_time": "17:05",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-09 11:17:17",
+      "fetched_at": "2026-12-10 15:17:55",
       "operating_confirmed": false
     },
     {
@@ -736,12 +736,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-15",
-      "price": 2880,
+      "price": 2880.0,
       "airline": "南方航空",
       "flight_no": "CZ4508",
       "depart_time": "17:05",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-09 11:17:17",
+      "fetched_at": "2026-12-10 15:17:55",
       "operating_confirmed": false
     },
     {
@@ -749,12 +749,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-15",
-      "price": 2440,
+      "price": 2440.0,
       "airline": "南方航空",
       "flight_no": "CZ5656",
       "depart_time": "17:35",
       "arrive_time": "21:00",
-      "fetched_at": "2026-12-09 11:17:17",
+      "fetched_at": "2026-12-10 15:17:55",
       "operating_confirmed": false
     },
     {
@@ -762,12 +762,12 @@
       "from_city": "KMG",
       "to_city": "PKX",
       "depart_date": "2027-02-15",
-      "price": 2540,
+      "price": 2540.0,
       "airline": "东方航空",
       "flight_no": "MU8319",
       "depart_time": "17:35",
       "arrive_time": "21:00",
-      "fetched_at": "2026-12-09 11:17:17",
+      "fetched_at": "2026-12-10 15:17:55",
       "operating_confirmed": false
     }
   ]
