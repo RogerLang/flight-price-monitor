@@ -11,7 +11,9 @@
     "direct_only": true,
     "exclude_flight_nos": [
       "MU8089",
-      "MU8257"
+      "MU8257",
+      "MU8191",
+      "MU8124"
     ]
   },
   "routes": [
@@ -370,19 +372,6 @@
       "from_city": "PKX",
       "to_city": "KMG",
       "depart_date": "2027-02-02",
-      "price": 1790,
-      "airline": "东方航空",
-      "flight_no": "MU8191",
-      "depart_time": "14:45",
-      "arrive_time": "20:00",
-      "fetched_at": "2026-12-09 11:09:05",
-      "operating_confirmed": false
-    },
-    {
-      "platform": "tongcheng",
-      "from_city": "PKX",
-      "to_city": "KMG",
-      "depart_date": "2027-02-02",
       "price": 2100,
       "airline": "南方航空",
       "flight_no": "CZ6159",
@@ -441,19 +430,6 @@
       "depart_time": "16:30",
       "arrive_time": "20:15",
       "fetched_at": "2026-12-09 11:09:05",
-      "operating_confirmed": false
-    },
-    {
-      "platform": "tongcheng",
-      "from_city": "KMG",
-      "to_city": "PKX",
-      "depart_date": "2027-02-14",
-      "price": 2550,
-      "airline": "东方航空",
-      "flight_no": "MU8124",
-      "depart_time": "12:45",
-      "arrive_time": "16:05",
-      "fetched_at": "2026-12-09 11:16:49",
       "operating_confirmed": false
     },
     {
@@ -623,19 +599,6 @@
       "depart_time": "17:35",
       "arrive_time": "21:00",
       "fetched_at": "2026-12-09 11:16:49",
-      "operating_confirmed": false
-    },
-    {
-      "platform": "tongcheng",
-      "from_city": "KMG",
-      "to_city": "PKX",
-      "depart_date": "2027-02-15",
-      "price": 2420,
-      "airline": "东方航空",
-      "flight_no": "MU8124",
-      "depart_time": "12:45",
-      "arrive_time": "16:05",
-      "fetched_at": "2026-12-09 11:17:17",
       "operating_confirmed": false
     },
     {

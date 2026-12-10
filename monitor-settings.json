@@ -40,7 +40,9 @@
     "direct_only": true,
     "exclude_flight_nos": [
       "MU8089",
-      "MU8257"
+      "MU8257",
+      "MU8191",
+      "MU8124"
     ]
   }
 }
