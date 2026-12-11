@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T15:18:06.816367+00:00",
-  "round_start_utc": "2026-12-10 14:56:04",
+  "generated_at": "2026-12-11T16:16:06.211005+00:00",
+  "round_start_utc": "2026-12-11 15:55:17",
   "filters": {
     "airlines": [
       "MU",
@@ -52,7 +52,7 @@
       "flight_no": "MU5702",
       "depart_time": "12:30",
       "arrive_time": "15:50",
-      "fetched_at": "2026-12-10 15:08:36",
+      "fetched_at": "2026-12-11 16:06:58",
       "operating_confirmed": false
     },
     {
@@ -65,7 +65,7 @@
       "flight_no": "CZ4503",
       "depart_time": "12:30",
       "arrive_time": "15:50",
-      "fetched_at": "2026-12-10 15:08:36",
+      "fetched_at": "2026-12-11 16:06:58",
       "operating_confirmed": false
     },
     {
@@ -78,7 +78,7 @@
       "flight_no": "CZ5655",
       "depart_time": "12:50",
       "arrive_time": "16:30",
-      "fetched_at": "2026-12-10 15:08:36",
+      "fetched_at": "2026-12-11 16:06:58",
       "operating_confirmed": false
     },
     {
@@ -91,7 +91,7 @@
       "flight_no": "MU8318",
       "depart_time": "12:50",
       "arrive_time": "16:30",
-      "fetched_at": "2026-12-10 15:08:36",
+      "fetched_at": "2026-12-11 16:06:58",
       "operating_confirmed": false
     },
     {
@@ -104,7 +104,7 @@
       "flight_no": "CZ8905",
       "depart_time": "14:40",
       "arrive_time": "18:15",
-      "fetched_at": "2026-12-10 15:08:36",
+      "fetched_at": "2026-12-11 16:06:58",
       "operating_confirmed": false
     },
     {
@@ -117,7 +117,7 @@
       "flight_no": "MU8508",
       "depart_time": "14:40",
       "arrive_time": "18:15",
-      "fetched_at": "2026-12-10 15:08:36",
+      "fetched_at": "2026-12-11 16:06:58",
       "operating_confirmed": false
     },
     {
@@ -130,7 +130,7 @@
       "flight_no": "CZ6159",
       "depart_time": "15:45",
       "arrive_time": "19:25",
-      "fetched_at": "2026-12-10 15:08:36",
+      "fetched_at": "2026-12-11 16:06:58",
       "operating_confirmed": false
     },
     {
@@ -143,7 +143,7 @@
       "flight_no": "MU8358",
       "depart_time": "15:45",
       "arrive_time": "19:25",
-      "fetched_at": "2026-12-10 15:08:36",
+      "fetched_at": "2026-12-11 16:06:58",
       "operating_confirmed": false
     },
     {
@@ -156,7 +156,7 @@
       "flight_no": "MU5706",
       "depart_time": "16:30",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-10 15:08:36",
+      "fetched_at": "2026-12-11 16:06:58",
       "operating_confirmed": false
     },
     {
@@ -169,7 +169,7 @@
       "flight_no": "CZ4507",
       "depart_time": "16:30",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-10 15:08:36",
+      "fetched_at": "2026-12-11 16:06:58",
       "operating_confirmed": false
     },
     {
@@ -182,7 +182,7 @@
       "flight_no": "MU5702",
       "depart_time": "12:30",
       "arrive_time": "15:50",
-      "fetched_at": "2026-12-10 15:09:00",
+      "fetched_at": "2026-12-11 16:07:22",
       "operating_confirmed": false
     },
     {
@@ -195,7 +195,7 @@
       "flight_no": "CZ4503",
       "depart_time": "12:30",
       "arrive_time": "15:50",
-      "fetched_at": "2026-12-10 15:09:00",
+      "fetched_at": "2026-12-11 16:07:22",
       "operating_confirmed": false
     },
     {
@@ -208,7 +208,7 @@
       "flight_no": "CZ5655",
       "depart_time": "12:50",
       "arrive_time": "16:30",
-      "fetched_at": "2026-12-10 15:09:00",
+      "fetched_at": "2026-12-11 16:07:22",
       "operating_confirmed": false
     },
     {
@@ -221,7 +221,7 @@
       "flight_no": "MU8318",
       "depart_time": "12:50",
       "arrive_time": "16:30",
-      "fetched_at": "2026-12-10 15:09:00",
+      "fetched_at": "2026-12-11 16:07:22",
       "operating_confirmed": false
     },
     {
@@ -234,7 +234,7 @@
       "flight_no": "CZ8905",
       "depart_time": "14:40",
       "arrive_time": "18:15",
-      "fetched_at": "2026-12-10 15:09:00",
+      "fetched_at": "2026-12-11 16:07:22",
       "operating_confirmed": false
     },
     {
@@ -247,7 +247,7 @@
       "flight_no": "MU8508",
       "depart_time": "14:40",
       "arrive_time": "18:15",
-      "fetched_at": "2026-12-10 15:09:00",
+      "fetched_at": "2026-12-11 16:07:22",
       "operating_confirmed": false
     },
     {
@@ -260,7 +260,7 @@
       "flight_no": "CZ6159",
       "depart_time": "15:45",
       "arrive_time": "19:25",
-      "fetched_at": "2026-12-10 15:09:00",
+      "fetched_at": "2026-12-11 16:07:22",
       "operating_confirmed": false
     },
     {
@@ -273,7 +273,7 @@
       "flight_no": "MU8358",
       "depart_time": "15:45",
       "arrive_time": "19:25",
-      "fetched_at": "2026-12-10 15:09:00",
+      "fetched_at": "2026-12-11 16:07:22",
       "operating_confirmed": false
     },
     {
@@ -286,7 +286,7 @@
       "flight_no": "MU6141",
       "depart_time": "15:50",
       "arrive_time": "19:00",
-      "fetched_at": "2026-12-10 15:09:00",
+      "fetched_at": "2026-12-11 16:07:22",
       "operating_confirmed": false
     },
     {
@@ -299,7 +299,7 @@
       "flight_no": "MU5706",
       "depart_time": "16:30",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-10 15:09:00",
+      "fetched_at": "2026-12-11 16:07:22",
       "operating_confirmed": false
     },
     {
@@ -312,7 +312,7 @@
       "flight_no": "CZ4507",
       "depart_time": "16:30",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-10 15:09:00",
+      "fetched_at": "2026-12-11 16:07:22",
       "operating_confirmed": false
     },
     {
@@ -325,7 +325,7 @@
       "flight_no": "MU5702",
       "depart_time": "12:30",
       "arrive_time": "15:50",
-      "fetched_at": "2026-12-10 15:09:24",
+      "fetched_at": "2026-12-11 16:07:45",
       "operating_confirmed": false
     },
     {
@@ -338,7 +338,7 @@
       "flight_no": "CZ4503",
       "depart_time": "12:30",
       "arrive_time": "15:50",
-      "fetched_at": "2026-12-10 15:09:24",
+      "fetched_at": "2026-12-11 16:07:45",
       "operating_confirmed": false
     },
     {
@@ -351,7 +351,7 @@
       "flight_no": "CZ5655",
       "depart_time": "12:50",
       "arrive_time": "16:30",
-      "fetched_at": "2026-12-10 15:09:24",
+      "fetched_at": "2026-12-11 16:07:45",
       "operating_confirmed": false
     },
     {
@@ -364,7 +364,7 @@
       "flight_no": "MU8318",
       "depart_time": "12:50",
       "arrive_time": "16:30",
-      "fetched_at": "2026-12-10 15:09:24",
+      "fetched_at": "2026-12-11 16:07:45",
       "operating_confirmed": false
     },
     {
@@ -377,7 +377,7 @@
       "flight_no": "CZ6159",
       "depart_time": "15:45",
       "arrive_time": "19:25",
-      "fetched_at": "2026-12-10 15:09:24",
+      "fetched_at": "2026-12-11 16:07:45",
       "operating_confirmed": false
     },
     {
@@ -390,7 +390,7 @@
       "flight_no": "MU8358",
       "depart_time": "15:45",
       "arrive_time": "19:25",
-      "fetched_at": "2026-12-10 15:09:24",
+      "fetched_at": "2026-12-11 16:07:45",
       "operating_confirmed": false
     },
     {
@@ -403,7 +403,7 @@
       "flight_no": "MU6141",
       "depart_time": "15:50",
       "arrive_time": "19:00",
-      "fetched_at": "2026-12-10 15:09:24",
+      "fetched_at": "2026-12-11 16:07:45",
       "operating_confirmed": false
     },
     {
@@ -416,7 +416,7 @@
       "flight_no": "MU5706",
       "depart_time": "16:30",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-10 15:09:24",
+      "fetched_at": "2026-12-11 16:07:45",
       "operating_confirmed": false
     },
     {
@@ -429,7 +429,7 @@
       "flight_no": "CZ4507",
       "depart_time": "16:30",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-10 15:09:24",
+      "fetched_at": "2026-12-11 16:07:45",
       "operating_confirmed": false
     },
     {
@@ -442,7 +442,7 @@
       "flight_no": "CZ4342",
       "depart_time": "13:15",
       "arrive_time": "16:25",
-      "fetched_at": "2026-12-10 15:17:27",
+      "fetched_at": "2026-12-11 16:15:31",
       "operating_confirmed": false
     },
     {
@@ -455,7 +455,7 @@
       "flight_no": "MU3102",
       "depart_time": "13:15",
       "arrive_time": "16:45",
-      "fetched_at": "2026-12-10 15:17:27",
+      "fetched_at": "2026-12-11 16:15:31",
       "operating_confirmed": false
     },
     {
@@ -468,7 +468,7 @@
       "flight_no": "CZ3902",
       "depart_time": "13:15",
       "arrive_time": "16:45",
-      "fetched_at": "2026-12-10 15:17:27",
+      "fetched_at": "2026-12-11 16:15:31",
       "operating_confirmed": false
     },
     {
@@ -481,7 +481,7 @@
       "flight_no": "CZ4510",
       "depart_time": "15:00",
       "arrive_time": "18:30",
-      "fetched_at": "2026-12-10 15:17:27",
+      "fetched_at": "2026-12-11 16:15:31",
       "operating_confirmed": false
     },
     {
@@ -494,7 +494,7 @@
       "flight_no": "MU5709",
       "depart_time": "15:00",
       "arrive_time": "18:30",
-      "fetched_at": "2026-12-10 15:17:27",
+      "fetched_at": "2026-12-11 16:15:31",
       "operating_confirmed": false
     },
     {
@@ -507,7 +507,7 @@
       "flight_no": "MU8333",
       "depart_time": "15:35",
       "arrive_time": "18:55",
-      "fetched_at": "2026-12-10 15:17:27",
+      "fetched_at": "2026-12-11 16:15:31",
       "operating_confirmed": false
     },
     {
@@ -520,7 +520,7 @@
       "flight_no": "CZ6112",
       "depart_time": "15:35",
       "arrive_time": "18:55",
-      "fetched_at": "2026-12-10 15:17:27",
+      "fetched_at": "2026-12-11 16:15:31",
       "operating_confirmed": false
     },
     {
@@ -533,7 +533,7 @@
       "flight_no": "CZ4512",
       "depart_time": "16:20",
       "arrive_time": "19:45",
-      "fetched_at": "2026-12-10 15:17:27",
+      "fetched_at": "2026-12-11 16:15:31",
       "operating_confirmed": false
     },
     {
@@ -546,7 +546,7 @@
       "flight_no": "MU5711",
       "depart_time": "16:20",
       "arrive_time": "19:45",
-      "fetched_at": "2026-12-10 15:17:27",
+      "fetched_at": "2026-12-11 16:15:31",
       "operating_confirmed": false
     },
     {
@@ -559,7 +559,7 @@
       "flight_no": "MU5707",
       "depart_time": "17:05",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-10 15:17:27",
+      "fetched_at": "2026-12-11 16:15:31",
       "operating_confirmed": false
     },
     {
@@ -572,7 +572,7 @@
       "flight_no": "CZ4508",
       "depart_time": "17:05",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-10 15:17:27",
+      "fetched_at": "2026-12-11 16:15:31",
       "operating_confirmed": false
     },
     {
@@ -585,7 +585,7 @@
       "flight_no": "MU8319",
       "depart_time": "17:35",
       "arrive_time": "21:00",
-      "fetched_at": "2026-12-10 15:17:27",
+      "fetched_at": "2026-12-11 16:15:31",
       "operating_confirmed": false
     },
     {
@@ -598,7 +598,7 @@
       "flight_no": "CZ5656",
       "depart_time": "17:35",
       "arrive_time": "21:00",
-      "fetched_at": "2026-12-10 15:17:27",
+      "fetched_at": "2026-12-11 16:15:31",
       "operating_confirmed": false
     },
     {
@@ -611,7 +611,7 @@
       "flight_no": "CZ3902",
       "depart_time": "13:15",
       "arrive_time": "16:45",
-      "fetched_at": "2026-12-10 15:17:55",
+      "fetched_at": "2026-12-11 16:15:56",
       "operating_confirmed": false
     },
     {
@@ -624,7 +624,7 @@
       "flight_no": "MU3102",
       "depart_time": "13:15",
       "arrive_time": "16:45",
-      "fetched_at": "2026-12-10 15:17:55",
+      "fetched_at": "2026-12-11 16:15:56",
       "operating_confirmed": false
     },
     {
@@ -637,7 +637,7 @@
       "flight_no": "CZ4342",
       "depart_time": "13:15",
       "arrive_time": "16:25",
-      "fetched_at": "2026-12-10 15:17:55",
+      "fetched_at": "2026-12-11 16:15:56",
       "operating_confirmed": false
     },
     {
@@ -650,7 +650,7 @@
       "flight_no": "MU5709",
       "depart_time": "15:00",
       "arrive_time": "18:30",
-      "fetched_at": "2026-12-10 15:17:55",
+      "fetched_at": "2026-12-11 16:15:56",
       "operating_confirmed": false
     },
     {
@@ -663,7 +663,7 @@
       "flight_no": "CZ4510",
       "depart_time": "15:00",
       "arrive_time": "18:30",
-      "fetched_at": "2026-12-10 15:17:55",
+      "fetched_at": "2026-12-11 16:15:56",
       "operating_confirmed": false
     },
     {
@@ -676,7 +676,7 @@
       "flight_no": "CZ6112",
       "depart_time": "15:35",
       "arrive_time": "18:55",
-      "fetched_at": "2026-12-10 15:17:55",
+      "fetched_at": "2026-12-11 16:15:56",
       "operating_confirmed": false
     },
     {
@@ -689,7 +689,7 @@
       "flight_no": "MU8333",
       "depart_time": "15:35",
       "arrive_time": "18:55",
-      "fetched_at": "2026-12-10 15:17:55",
+      "fetched_at": "2026-12-11 16:15:56",
       "operating_confirmed": false
     },
     {
@@ -702,7 +702,7 @@
       "flight_no": "MU5711",
       "depart_time": "16:20",
       "arrive_time": "19:45",
-      "fetched_at": "2026-12-10 15:17:55",
+      "fetched_at": "2026-12-11 16:15:56",
       "operating_confirmed": false
     },
     {
@@ -715,7 +715,7 @@
       "flight_no": "CZ4512",
       "depart_time": "16:20",
       "arrive_time": "19:45",
-      "fetched_at": "2026-12-10 15:17:55",
+      "fetched_at": "2026-12-11 16:15:56",
       "operating_confirmed": false
     },
     {
@@ -728,7 +728,7 @@
       "flight_no": "MU5707",
       "depart_time": "17:05",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-10 15:17:55",
+      "fetched_at": "2026-12-11 16:15:56",
       "operating_confirmed": false
     },
     {
@@ -741,7 +741,7 @@
       "flight_no": "CZ4508",
       "depart_time": "17:05",
       "arrive_time": "20:15",
-      "fetched_at": "2026-12-10 15:17:55",
+      "fetched_at": "2026-12-11 16:15:56",
       "operating_confirmed": false
     },
     {
@@ -754,7 +754,7 @@
       "flight_no": "CZ5656",
       "depart_time": "17:35",
       "arrive_time": "21:00",
-      "fetched_at": "2026-12-10 15:17:55",
+      "fetched_at": "2026-12-11 16:15:56",
       "operating_confirmed": false
     },
     {
@@ -767,7 +767,7 @@
       "flight_no": "MU8319",
       "depart_time": "17:35",
       "arrive_time": "21:00",
-      "fetched_at": "2026-12-10 15:17:55",
+      "fetched_at": "2026-12-11 16:15:56",
       "operating_confirmed": false
     }
   ]
